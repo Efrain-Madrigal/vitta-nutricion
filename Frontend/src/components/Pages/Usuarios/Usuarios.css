@@ -1,0 +1,58 @@
+.users-page{width:100%;max-width:none;margin:0;box-sizing:border-box}
+.users-page>header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:25px}
+.users-kicker{margin:0 0 3px;color:var(--color-primario);font-size:.73rem;font-weight:800;letter-spacing:.13em}
+.users-page h1{margin:0;font-size:2.5rem;font-weight:500}
+.users-page header p:last-child{margin:4px 0 0;color:var(--color-texto-suave)}
+.users-count{padding:8px 12px;border-radius:20px;background:var(--color-acento-suave);color:var(--color-acento-texto);font-size:.8rem;font-weight:700;white-space:nowrap}
+.users-grid{display:grid;grid-template-columns:minmax(270px,.8fr) minmax(380px,1.4fr);align-items:start;gap:20px}
+.users-form,.users-list{padding:22px;border:1px solid var(--color-borde);border-radius:16px;background:var(--color-superficie);box-shadow:0 5px 18px rgba(57,53,111,.04)}
+.users-form h2,.users-list h2{margin:0 0 18px;font-size:1.3rem;font-weight:600}
+.users-form{display:grid;gap:13px}
+.users-form label{display:grid;gap:6px;color:var(--color-texto);font-size:.82rem;font-weight:650}
+.users-form input,.users-form select{height:42px;box-sizing:border-box;padding:0 11px;border:1px solid var(--color-borde);border-radius:9px;background:var(--color-fondo);color:var(--color-texto);font:inherit;font-size:.87rem}
+.users-password-wrap{position:relative}
+.users-password-wrap input{width:100%;padding-right:42px}
+.users-password-toggle{position:absolute;top:50%;right:6px;display:grid;width:32px;height:32px;place-items:center;transform:translateY(-50%);border:0;border-radius:7px;background:transparent;color:var(--color-texto-suave);cursor:pointer}
+.users-password-toggle:hover{background:var(--color-acento-suave);color:var(--color-acento-texto)}
+.users-password-toggle:focus-visible{outline:2px solid var(--color-primario);outline-offset:1px}
+.users-form input:focus,.users-form select:focus{outline:2px solid var(--color-primario);outline-offset:1px}
+.users-form small{color:var(--color-texto-suave);font-weight:400}
+.users-form>button{height:44px;border:0;border-radius:9px;background:var(--color-primario);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.users-form>button:disabled{opacity:.65;cursor:wait}
+.users-error,.users-success{margin:0 0 14px;font-size:.84rem}.users-error{color:#b42318}.users-success{color:#21844a}
+.users-groups{display:grid;gap:16px;min-width:0}
+.users-filter{display:grid;gap:6px;color:var(--color-texto-suave);font-size:.8rem;font-weight:650}
+.users-filter input{height:40px;box-sizing:border-box;padding:0 11px;border:1px solid var(--color-borde);border-radius:9px;background:var(--color-superficie);color:var(--color-texto);font:inherit;font-weight:400}
+.users-group{min-width:0}
+.nutritionist-oversight-list{display:grid;gap:12px}
+.nutritionist-oversight-card{min-width:0;padding:15px;border:1px solid var(--color-borde);border-radius:12px;background:var(--color-superficie-suave)}
+.nutritionist-oversight-header{display:flex;align-items:center;gap:10px;min-width:0}
+.nutritionist-oversight-header .users-person{flex:1}
+.nutritionist-patient-count{padding:6px 9px;border-radius:999px;background:var(--color-acento-suave);color:var(--color-acento-texto);font-size:.72rem;font-weight:750;white-space:nowrap}
+.nutritionist-patients{margin:14px 0 0 50px;padding-top:12px;border-top:1px solid var(--color-borde)}
+.nutritionist-patients h3{margin:0 0 7px;color:var(--color-texto-suave);font-size:.75rem;font-weight:750;text-transform:uppercase;letter-spacing:.07em}
+.nutritionist-patients ul{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.nutritionist-patients li{display:flex;align-items:center;gap:10px;min-height:52px;padding:7px 0;border-bottom:1px solid var(--color-borde)}
+.nutritionist-patients li:last-child{border-bottom:0}
+.assigned-patient-avatar{display:grid;flex:0 0 32px;width:32px;height:32px;place-items:center;border-radius:50%;background:var(--color-acento-suave);color:var(--color-acento-texto);font-size:.75rem;font-weight:750}
+.nutritionist-no-patients{margin:0;padding:7px 0;color:var(--color-texto-suave);font-size:.8rem}
+.users-group-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.users-group-heading h2{margin:0}
+.users-group-heading p{margin:4px 0 16px;color:var(--color-texto-suave);font-size:.82rem}
+.users-list ul{display:grid;gap:3px;margin:0;padding:0;list-style:none}
+.users-list li{display:flex;align-items:center;gap:12px;min-height:66px;padding:8px 0;border-bottom:1px solid var(--color-borde)}
+.users-list li:last-child{border-bottom:0}
+.users-avatar{display:grid;flex:0 0 40px;width:40px;height:40px;place-items:center;border-radius:50%;background:var(--color-acento-suave);color:var(--color-acento-texto);font-weight:750}
+.users-person{display:grid;flex:1;min-width:0;gap:4px}
+.users-person strong,.users-person small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.users-person strong{font-size:.87rem}.users-person small{color:var(--color-texto-suave);font-size:.77rem}
+.users-group .users-person .patient-nutritionist{overflow-wrap:anywhere;white-space:normal;color:var(--color-acento-texto)}
+.users-role{padding:5px 8px;border-radius:14px;background:var(--color-superficie-suave);color:var(--color-texto-suave);font-size:.68rem;font-weight:700;white-space:nowrap}
+.role-superusuario{background:#efedf8;color:#5149a5}.role-administrador{background:#e9f2ff;color:#285c9b}
+.users-empty{color:var(--color-texto-suave);font-size:.86rem}
+.user-row-actions{display:flex;gap:5px}
+.user-row-actions button{padding:6px 8px;border:1px solid var(--color-borde);border-radius:7px;background:transparent;color:var(--color-acento-texto);font:inherit;font-size:.7rem;cursor:pointer}
+.user-row-actions .user-delete-action{color:#b42318}.user-row-actions .user-delete-action:hover{background:#fff1f0}
+@media(max-width:850px){.users-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.nutritionist-oversight-header{flex-wrap:wrap}.nutritionist-oversight-header .users-person{min-width:45%}.nutritionist-patient-count{margin-left:50px}.nutritionist-patients{margin-left:0}}
+@media(max-width:560px){.users-page>header{align-items:flex-start}.users-list li{flex-wrap:wrap}.users-person{min-width:45%}.user-row-actions{margin-left:52px}.nutritionist-patients li{flex-wrap:wrap}.nutritionist-patients li .users-person{min-width:55%}.nutritionist-patients li .user-row-actions{margin-left:42px}}

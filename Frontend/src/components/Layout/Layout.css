@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.layout-container {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background:
+    radial-gradient(ellipse at 11% 8%, rgba(177, 207, 168, 0.18), transparent 40%),
+    radial-gradient(ellipse at 88% 14%, rgba(229, 204, 151, 0.12), transparent 37%),
+    radial-gradient(ellipse at 75% 94%, rgba(156, 194, 164, 0.14), transparent 42%),
+    var(--color-fondo);
+  background-attachment: fixed;
+  overflow: hidden;
+}
+
+.layout-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 14% 18%, rgba(255,255,255,.94) 0 1px, rgba(226,246,229,.74) 2px 4px, rgba(99,155,113,.22) 6px 8px, transparent 11px),
+    radial-gradient(circle at 36% 72%, rgba(255,255,255,.9) 0 1px, rgba(226,246,229,.68) 2px 3px, rgba(99,155,113,.2) 5px 7px, transparent 10px),
+    radial-gradient(circle at 63% 28%, rgba(255,255,255,.96) 0 1px, rgba(226,246,229,.7) 2px 4px, rgba(99,155,113,.2) 6px 8px, transparent 11px),
+    radial-gradient(circle at 88% 67%, rgba(255,255,255,.94) 0 1px, rgba(226,246,229,.7) 2px 4px, rgba(99,155,113,.2) 6px 8px, transparent 11px),
+    radial-gradient(ellipse at 14% 18%, transparent 0 13px, rgba(255,255,255,.18) 14px 15px, transparent 16px 24px),
+    radial-gradient(ellipse at 63% 28%, transparent 0 13px, rgba(255,255,255,.15) 14px 15px, transparent 16px 24px);
+}
+
+:root[data-theme='dark'] .layout-container::before {
+  opacity: .55;
+  background-image:
+    radial-gradient(circle at 14% 18%, rgba(255,255,255,.72) 0 1px, rgba(186,220,190,.42) 2px 4px, rgba(99,155,113,.2) 6px 8px, transparent 11px),
+    radial-gradient(circle at 36% 72%, rgba(255,255,255,.68) 0 1px, rgba(186,220,190,.36) 2px 3px, rgba(99,155,113,.16) 5px 7px, transparent 10px),
+    radial-gradient(circle at 63% 28%, rgba(255,255,255,.7) 0 1px, rgba(186,220,190,.4) 2px 4px, rgba(99,155,113,.17) 6px 8px, transparent 11px),
+    radial-gradient(circle at 88% 67%, rgba(255,255,255,.68) 0 1px, rgba(186,220,190,.38) 2px 4px, rgba(99,155,113,.17) 6px 8px, transparent 11px),
+    radial-gradient(ellipse at 14% 18%, transparent 0 13px, rgba(255,255,255,.12) 14px 15px, transparent 16px 24px),
+    radial-gradient(ellipse at 63% 28%, transparent 0 13px, rgba(255,255,255,.1) 14px 15px, transparent 16px 24px);
+}
+
+:root[data-theme='dark'] .layout-container {
+  background:
+    radial-gradient(ellipse at 11% 8%, rgba(62, 100, 68, 0.16), transparent 40%),
+    radial-gradient(ellipse at 88% 14%, rgba(112, 91, 52, 0.09), transparent 37%),
+    radial-gradient(ellipse at 75% 94%, rgba(46, 91, 66, 0.13), transparent 42%),
+    var(--color-fondo);
+}
+
+.main-wrapper {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-area {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  color: var(--color-texto);
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .layout-container {
+    width: 100%;
+  }
+
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 9;
+    border: 0;
+    background: rgba(15, 23, 42, 0.4);
+  }
+
+  .content-area {
+    padding: 20px;
+  }
+}

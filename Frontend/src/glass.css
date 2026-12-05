@@ -1,0 +1,197 @@
+/* Superficies translúcidas compartidas: paneles, navegación, datos y diálogos. */
+.main-wrapper,
+.content-area {
+  background: transparent;
+}
+
+.topbar,
+.sidebar,
+.data-card,
+.summary-card,
+.card,
+.nutrition-chart-card,
+.users-form,
+.users-list,
+.settings-form,
+.record-modal,
+.global-search-results,
+.account-menu {
+  background-color: var(--color-superficie);
+  border-color: var(--color-glass-borde);
+  -webkit-backdrop-filter: blur(var(--desenfoque-glass)) saturate(140%);
+  backdrop-filter: blur(var(--desenfoque-glass)) saturate(140%);
+}
+
+.data-card,
+.summary-card,
+.card,
+.nutrition-chart-card,
+.users-form,
+.users-list,
+.settings-form,
+.record-modal,
+.global-search-results,
+.account-menu {
+  box-shadow: var(--sombra-glass);
+}
+
+.page-count {
+  background: var(--color-superficie);
+  border-color: var(--color-glass-borde);
+  -webkit-backdrop-filter: blur(12px) saturate(135%);
+  backdrop-filter: blur(12px) saturate(135%);
+}
+
+.global-search,
+.login-input-wrap {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.global-search:focus-within,
+.search-field input:focus,
+.form-field input:focus,
+.form-field select:focus {
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(79, 128, 96, 0.16);
+}
+
+.data-table tbody tr {
+  transition: background-color 0.16s ease;
+}
+
+.data-table tbody tr:hover {
+  background: rgba(171, 201, 165, 0.12);
+}
+
+:root[data-theme='dark'] .data-table tbody tr:hover {
+  background: rgba(153, 190, 151, 0.08);
+}
+
+.role-superusuario {
+  background: rgba(166, 199, 157, 0.3) !important;
+  color: var(--color-acento-texto) !important;
+}
+
+.role-administrador {
+  background: rgba(219, 194, 139, 0.25) !important;
+  color: var(--color-texto) !important;
+}
+
+.login-notice {
+  -webkit-backdrop-filter: blur(12px) saturate(130%);
+  backdrop-filter: blur(12px) saturate(130%);
+}
+
+/* Vidrio esmerilado con ondas y microtextura tipo cristal mojado. */
+.layout-container {
+  background:
+    radial-gradient(ellipse at 14% 20%, rgba(130, 202, 177, .16), transparent 42%),
+    radial-gradient(ellipse at 84% 28%, rgba(179, 218, 189, .13), transparent 43%),
+    radial-gradient(ellipse at 62% 88%, rgba(201, 190, 142, .1), transparent 40%),
+    var(--color-fondo);
+}
+
+.login-page {
+  background:
+    radial-gradient(ellipse at 14% 20%, rgba(130, 202, 177, .16), transparent 42%),
+    radial-gradient(ellipse at 84% 28%, rgba(179, 218, 189, .13), transparent 43%),
+    radial-gradient(ellipse at 62% 88%, rgba(201, 190, 142, .1), transparent 40%),
+    var(--color-fondo);
+}
+
+.login-card {
+  background: rgba(244, 252, 255, .52);
+  border-color: rgba(255, 255, 255, .82);
+  box-shadow: 0 24px 70px rgba(28, 91, 126, .18), inset 0 1px 0 rgba(255,255,255,.88);
+}
+
+.login-page .login-card {
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+  backdrop-filter: blur(18px) saturate(145%);
+}
+
+.login-input-wrap {
+  background: rgba(233, 246, 250, .72);
+  border-color: rgba(255, 255, 255, .84);
+}
+
+.layout-container::before,
+.login-page::before {
+  opacity: .3;
+  background-image:
+    url('./water-glass.svg'),
+    linear-gradient(125deg, rgba(255,255,255,.22), transparent 48%, rgba(255,255,255,.16));
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  mix-blend-mode: soft-light;
+}
+
+:root[data-theme='dark'] .layout-container {
+  background:
+    radial-gradient(ellipse at 14% 20%, rgba(57, 130, 111, .18), transparent 42%),
+    radial-gradient(ellipse at 84% 28%, rgba(78, 130, 103, .15), transparent 43%),
+    radial-gradient(ellipse at 62% 88%, rgba(135, 116, 72, .09), transparent 40%),
+    var(--color-fondo);
+}
+
+:root[data-theme='dark'] .login-page {
+  background:
+    radial-gradient(ellipse at 14% 20%, rgba(57, 130, 111, .18), transparent 42%),
+    radial-gradient(ellipse at 84% 28%, rgba(78, 130, 103, .15), transparent 43%),
+    radial-gradient(ellipse at 62% 88%, rgba(135, 116, 72, .09), transparent 40%),
+    var(--color-fondo);
+}
+
+:root[data-theme='dark'] .login-card {
+  background: rgba(25, 47, 58, .54);
+  border-color: rgba(193, 229, 237, .2);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(210,240,245,.12);
+}
+
+:root[data-theme='dark'] .login-page .login-card {
+  background: rgba(25, 47, 58, .54);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+  backdrop-filter: blur(18px) saturate(145%);
+}
+
+:root[data-theme='dark'] .login-input-wrap {
+  background: rgba(15, 35, 44, .75);
+}
+
+:root[data-theme='dark'] .layout-container::before,
+:root[data-theme='dark'] .login-page::before {
+  opacity: .24;
+}
+
+:root .login-page {
+  background:
+    radial-gradient(ellipse at 14% 20%, rgba(130, 202, 177, .16), transparent 42%),
+    radial-gradient(ellipse at 84% 28%, rgba(179, 218, 189, .13), transparent 43%),
+    radial-gradient(ellipse at 62% 88%, rgba(201, 190, 142, .1), transparent 40%),
+    var(--color-fondo);
+}
+
+:root[data-theme='dark'] .login-page {
+  background:
+    radial-gradient(ellipse at 14% 20%, rgba(57, 130, 111, .18), transparent 42%),
+    radial-gradient(ellipse at 84% 28%, rgba(78, 130, 103, .15), transparent 43%),
+    radial-gradient(ellipse at 62% 88%, rgba(135, 116, 72, .09), transparent 40%),
+    var(--color-fondo);
+}
+
+body .login-page::before { opacity: .22; }
+:root[data-theme='dark'] body .login-page::before { opacity: .18; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+

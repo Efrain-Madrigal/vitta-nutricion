@@ -1,0 +1,6 @@
+.report-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+.report-toolbar button,.report-restore-button { display: inline-flex; align-items: center; min-height: 38px; padding: 0 12px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-acento-texto); font: inherit; font-size: .8rem; font-weight: 650; cursor: pointer; }
+.report-toolbar button:disabled { opacity: .6; cursor: wait; }
+.report-restore-button { position: relative; overflow: hidden; }
+.report-restore-button input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+@media print { .sidebar,.topbar,.report-toolbar,.profile-shortcuts { display: none !important; } .content-area { overflow: visible !important; padding: 0 !important; } .layout-container { height: auto !important; overflow: visible !important; } .main-wrapper { display: block !important; } .data-card,.summary-card { break-inside: avoid; box-shadow: none !important; background: #fff !important; color: #111 !important; } }

@@ -1,0 +1,173 @@
+/* Paleta botánica y materiales glass para Vitta. */
+:root {
+  --primary-color: #4F8060;
+  --secondary-color: #294D38;
+  --accent-color: #A9CBA8;
+  --texto-pequeño: 0.8rem;
+  --texto-mediano: 1rem;
+  --texto-grande: 1.2rem;
+  --color-primario: #4F8060;
+  --color-secundario: #294D38;
+  --color-fondo: #EDF3E9;
+  --color-superficie: rgba(255, 255, 255, 0.76);
+  --color-texto: #28372D;
+  --color-texto-suave: #66776A;
+  --color-borde: rgba(255, 255, 255, 0.78);
+  --color-sidebar: rgba(224, 237, 222, 0.76);
+  --color-superficie-suave: rgba(246, 248, 241, 0.78);
+  --color-acento-suave: rgba(196, 220, 191, 0.52);
+  --color-acento-borde: #C4D7BE;
+  --color-acento-texto: #365E40;
+  --color-alerta-fondo: #FFF3DD;
+  --color-alerta-texto: #8B5B16;
+  --color-grafica-grid: #D8E3D5;
+  --color-grafica-texto: #4A5C4D;
+  --font-interface: "Roboto Flex", "Roboto", sans-serif;
+  --font-editorial: "EB Garamond", Georgia, serif;
+  --font-detail: "Roboto Italic", "Roboto", sans-serif;
+  --color-glass-borde: rgba(255, 255, 255, 0.72);
+  --sombra-glass: 0 18px 48px rgba(40, 76, 51, 0.13);
+  --desenfoque-glass: 18px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --primary-color: #91B99A;
+  --secondary-color: #D3E6D4;
+  --accent-color: #75A982;
+  --color-primario: #91B99A;
+  --color-secundario: #D3E6D4;
+  --color-fondo: #142019;
+  --color-superficie: rgba(31, 47, 36, 0.78);
+  --color-texto: #EFF5EC;
+  --color-texto-suave: #B4C3B5;
+  --color-borde: rgba(221, 240, 221, 0.14);
+  --color-sidebar: rgba(27, 43, 32, 0.82);
+  --color-superficie-suave: rgba(48, 66, 51, 0.72);
+  --color-acento-suave: rgba(89, 126, 91, 0.35);
+  --color-acento-borde: #526C53;
+  --color-acento-texto: #C6DEC5;
+  --color-alerta-fondo: rgba(115, 82, 37, 0.36);
+  --color-alerta-texto: #F2D49B;
+  --color-grafica-grid: #465949;
+  --color-grafica-texto: #C6D6C7;
+  --color-glass-borde: rgba(225, 242, 225, 0.13);
+  --sombra-glass: 0 18px 48px rgba(0, 0, 0, 0.28);
+}
+
+.auth-loading { min-height: 100vh; display: grid; place-items: center; color: var(--color-texto-suave); font-size: .95rem; }
+
+@font-face {
+  font-family: "Roboto";
+  src: url("./Assets/Typo/Roboto-VariableFont_wdth,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("./Assets/Typo/EBGaramond-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--font-interface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(177, 207, 168, 0.2), transparent 42%),
+    radial-gradient(ellipse at 88% 16%, rgba(229, 204, 151, 0.14), transparent 38%),
+    radial-gradient(ellipse at 76% 92%, rgba(156, 194, 164, 0.16), transparent 42%),
+    var(--color-fondo);
+  background-attachment: fixed;
+  color: var(--color-texto);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+:root[data-theme='dark'] body {
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(62, 100, 68, 0.2), transparent 42%),
+    radial-gradient(ellipse at 88% 16%, rgba(112, 91, 52, 0.1), transparent 38%),
+    radial-gradient(ellipse at 76% 92%, rgba(46, 91, 66, 0.16), transparent 42%),
+    var(--color-fondo);
+  background-attachment: fixed;
+}
+
+.topbar,
+.sidebar,
+.global-search,
+.global-search-results,
+.account-menu,
+.data-card,
+.summary-card,
+.card,
+.nutrition-chart-card,
+.login-card,
+.users-form,
+.users-list,
+.record-modal,
+.page-count,
+.settings-form {
+  -webkit-backdrop-filter: blur(var(--desenfoque-glass)) saturate(135%);
+  backdrop-filter: blur(var(--desenfoque-glass)) saturate(135%);
+  border-color: var(--color-glass-borde);
+}
+
+.topbar,
+.sidebar,
+.global-search-results,
+.account-menu,
+.data-card,
+.summary-card,
+.card,
+.nutrition-chart-card,
+.login-card,
+.users-form,
+.users-list,
+.record-modal,
+.settings-form {
+  box-shadow: var(--sombra-glass);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-editorial);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-interface);
+}
+
+.page-eyebrow,
+.users-kicker {
+  font-family: "Roboto", sans-serif;
+  letter-spacing: .12em;
+}
+
+.dashboard-intro,
+.page-heading > div > p:last-child,
+.section-heading > div > p,
+.dashboard-guide-heading > div > p:last-child {
+  font-family: var(--font-detail);
+  font-style: italic;
+}
+
+.superuser-stat-card strong,
+.role-stat-card strong,
+.summary-card strong,
+.page-count,
+.users-count {
+  font-family: "Roboto Flex", "Roboto", sans-serif;
+  font-variant-numeric: tabular-nums;
+}

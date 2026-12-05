@@ -1,0 +1,43 @@
+.meal-patient-picker,.meal-plan-editor-card,.meal-plan-view-card,.meal-adherence-summary { margin-bottom: 20px; padding: 22px; border: 1px solid var(--color-glass-borde); border-radius: 16px; background: var(--color-superficie); box-shadow: var(--sombra-glass); }
+.meal-patient-picker .search-field { display: block; margin-bottom: 14px; }
+.meal-patient-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 9px; }
+.meal-patient-option { display: grid; grid-template-columns: 42px minmax(0,1fr) auto; align-items: center; gap: 11px; width: 100%; padding: 11px; border: 1px solid var(--color-borde); border-radius: 11px; background: var(--color-superficie-suave); color: var(--color-texto); text-align: left; cursor: pointer; }
+.meal-patient-option:hover,.meal-patient-active { border-color: var(--color-primario); background: var(--color-acento-suave); }
+.meal-patient-option>span:nth-child(2) { display: grid; min-width: 0; gap: 3px; }
+.meal-patient-option strong { overflow: hidden; color: var(--color-secundario); text-overflow: ellipsis; white-space: nowrap; }
+.meal-patient-option small { overflow: hidden; color: var(--color-texto-suave); font-size: .74rem; text-overflow: ellipsis; white-space: nowrap; }
+.meal-patient-avatar { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 12px; background: var(--color-superficie); color: var(--color-acento-texto); font-weight: 800; }
+.meal-patient-plan-status { color: var(--color-acento-texto); font-size: .75rem; font-weight: 700; }
+.meal-plan-fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.meal-plan-editor-card textarea,.meal-plan-view-card textarea { box-sizing: border-box; width: 100%; min-height: 78px; padding: 10px 12px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-texto); font: inherit; resize: vertical; }
+.meal-plan-meals { display: grid; gap: 12px; margin-top: 16px; }
+.meal-plan-editor { padding: 15px; border: 1px solid var(--color-borde); border-radius: 12px; background: var(--color-superficie-suave); }
+.meal-plan-editor-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.meal-plan-editor-heading h3 { margin: 0; color: var(--color-secundario); font-size: .96rem; }
+.meal-plan-editor-heading button,.meal-plan-add,.meal-plan-delete { min-height: 36px; padding: 0 12px; border: 1px solid var(--color-borde); border-radius: 8px; background: var(--color-superficie); color: var(--color-acento-texto); font: inherit; font-size: .8rem; font-weight: 650; cursor: pointer; }
+.meal-plan-add { margin-top: 14px; }
+.meal-plan-delete { color: #a1362d; }
+.meal-plan-view-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.meal-plan-view-grid article { padding: 16px; border: 1px solid var(--color-borde); border-radius: 12px; background: var(--color-superficie-suave); }
+.meal-plan-view-grid article>div { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.meal-plan-view-grid h3 { margin: 0; color: var(--color-secundario); font-size: 1rem; }
+.meal-plan-view-grid time { color: var(--color-acento-texto); font-size: .84rem; font-weight: 700; }
+.meal-plan-view-grid p,.meal-plan-instructions { color: var(--color-texto); font-size: .88rem; line-height: 1.55; white-space: pre-wrap; }
+.meal-plan-view-grid small { color: var(--color-texto-suave); }
+.meal-plan-instructions { padding: 12px; border-left: 3px solid var(--color-primario); background: var(--color-superficie-suave); }
+.meal-plan-empty { padding: 24px; border: 1px dashed var(--color-borde); border-radius: 14px; background: var(--color-superficie); text-align: center; }
+.meal-plan-empty h2 { color: var(--color-secundario); font-size: 1.1rem; }
+.meal-plan-empty p { color: var(--color-texto-suave); }
+.meal-adherence-form { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); align-items: end; gap: 12px; margin-top: 18px; padding: 16px; border: 1px solid var(--color-borde); border-radius: 12px; }
+.meal-adherence-form h3,.meal-adherence-form>p { grid-column: 1 / -1; margin: 0; }
+.meal-adherence-form h3 { color: var(--color-secundario); font-size: 1rem; }
+.meal-adherence-form>p { color: var(--color-texto-suave); font-size: .82rem; }
+.meal-adherence-form select { min-height: 40px; padding: 0 10px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-texto); font: inherit; }
+.meal-adherence-form .primary-button { min-height: 40px; padding: 0 12px; border: 0; border-radius: 8px; background: var(--color-primario); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.meal-adherence-stats { display: flex; gap: 12px; margin: 12px 0; }
+.meal-adherence-stats article { display: grid; gap: 4px; min-width: 170px; padding: 12px; border: 1px solid var(--color-borde); border-radius: 10px; background: var(--color-superficie-suave); }
+.meal-adherence-stats span { color: var(--color-texto-suave); font-size: .78rem; }
+.meal-adherence-stats strong { color: var(--color-secundario); font-size: 1.25rem; }
+.meal-adherence-summary h2 { margin: 0; color: var(--color-secundario); font-size: 1.1rem; }
+@media (max-width: 760px) { .meal-plan-fields,.meal-adherence-form { grid-template-columns: 1fr; } .meal-adherence-form h3,.meal-adherence-form>p { grid-column: auto; } }
+@media (max-width: 600px) { .meal-patient-picker,.meal-plan-editor-card,.meal-plan-view-card,.meal-adherence-summary { padding: 16px; } .meal-patient-list { grid-template-columns: 1fr; } .meal-adherence-stats { flex-direction: column; } }

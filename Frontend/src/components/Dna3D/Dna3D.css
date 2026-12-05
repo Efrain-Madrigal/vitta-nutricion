@@ -1,0 +1,35 @@
+.dna-3d-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.dna-3d-canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  transform: translate(-50%, -50%);
+  filter:
+    drop-shadow(0 0 14px rgba(62, 255, 164, .42))
+    drop-shadow(0 0 32px rgba(57, 206, 139, .36))
+    drop-shadow(0 18px 26px rgba(7, 35, 28, .5));
+}
+
+@media (max-width: 700px) {
+  .dna-3d-canvas {
+    left: 50%;
+    width: 100vw;
+    height: 100vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dna-3d-canvas { opacity: .9; }
+}

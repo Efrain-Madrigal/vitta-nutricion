@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" fill="none">
+  <defs>
+    <linearGradient id="strandA" x1="80" y1="0" x2="310" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53C7A2"/><stop offset=".52" stop-color="#249B78"/><stop offset="1" stop-color="#8BC99B"/>
+    </linearGradient>
+    <linearGradient id="strandB" x1="340" y1="0" x2="60" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D3B66E"/><stop offset=".5" stop-color="#A4C98C"/><stop offset="1" stop-color="#48B99A"/>
+    </linearGradient>
+    <linearGradient id="rungs" x1="70" y1="0" x2="350" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F7B4D" stop-opacity=".58"/><stop offset=".18" stop-color="#DCC987" stop-opacity=".82"/><stop offset=".48" stop-color="#F5F1D6"/><stop offset=".72" stop-color="#A8D7AE" stop-opacity=".92"/><stop offset="1" stop-color="#277E69" stop-opacity=".72"/>
+    </linearGradient>
+    <radialGradient id="sphere" cx=".32" cy=".25" r=".8">
+      <stop stop-color="#FFFBE5"/><stop offset=".28" stop-color="#E8D99F"/><stop offset=".72" stop-color="#9EAD70"/><stop offset="1" stop-color="#426D56"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-10%" width="200%" height="120%">
+      <feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g opacity=".96" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M105 18C105 102 315 102 315 186S105 270 105 354 315 438 315 522 105 606 105 690 315 774 315 802" stroke="#123F39" stroke-width="25" opacity=".3"/>
+    <path d="M315 18C315 102 105 102 105 186S315 270 315 354 105 438 105 522 315 606 315 690 105 774 105 802" stroke="#123F39" stroke-width="25" opacity=".3"/>
+    <path d="M105 18C105 102 315 102 315 186S105 270 105 354 315 438 315 522 105 606 105 690 315 774 315 802" stroke="url(#strandA)" stroke-width="17" opacity=".96" filter="url(#glow)"/>
+    <path d="M315 18C315 102 105 102 105 186S315 270 315 354 105 438 105 522 315 606 315 690 105 774 105 802" stroke="url(#strandB)" stroke-width="14" opacity=".98" filter="url(#glow)"/>
+    <path d="M105 18C105 102 315 102 315 186S105 270 105 354 315 438 315 522 105 606 105 690 315 774 315 802" stroke="#E1F6D9" stroke-width="2.5" stroke-dasharray="2 10" opacity=".65"/>
+    <path d="M315 18C315 102 105 102 105 186S315 270 315 354 105 438 105 522 315 606 315 690 105 774 105 802" stroke="#F2E4B7" stroke-width="2" stroke-dasharray="2 11" opacity=".62"/>
+  </g>
+  <g stroke="#123F39" stroke-width="12" stroke-linecap="round" opacity=".28" transform="translate(0 3)">
+    <path d="M112 34H308M146 73H274M214 112H206M282 151H138M312 190H108M282 229H138M214 268H206M146 307H274M108 346H312M146 385H274M214 424H206M282 463H138M312 502H108M282 541H138M214 580H206M146 619H274M108 658H312M146 697H274M214 736H206M282 775H138"/>
+  </g>
+  <g stroke="url(#rungs)" stroke-width="7" stroke-linecap="round" opacity=".98">
+    <path d="M112 34H308M146 73H274M214 112H206M282 151H138M312 190H108M282 229H138M214 268H206M146 307H274M108 346H312M146 385H274M214 424H206M282 463H138M312 502H108M282 541H138M214 580H206M146 619H274M108 658H312M146 697H274M214 736H206M282 775H138"/>
+  </g>
+  <g stroke="#FFFBEA" stroke-width="1.6" stroke-linecap="round" opacity=".7" transform="translate(0 -2)">
+    <path d="M112 34H308M146 73H274M214 112H206M282 151H138M312 190H108M282 229H138M214 268H206M146 307H274M108 346H312M146 385H274M214 424H206M282 463H138M312 502H108M282 541H138M214 580H206M146 619H274M108 658H312M146 697H274M214 736H206M282 775H138"/>
+  </g>
+  <g fill="url(#sphere)" stroke="#F4F3DE" stroke-width="2.5" opacity=".98">
+    <circle cx="112" cy="34" r="7"/><circle cx="308" cy="34" r="7"/>
+    <circle cx="146" cy="73" r="6"/><circle cx="274" cy="73" r="6"/>
+    <circle cx="282" cy="151" r="6"/><circle cx="138" cy="151" r="6"/>
+    <circle cx="312" cy="190" r="7"/><circle cx="108" cy="190" r="7"/>
+    <circle cx="146" cy="307" r="6"/><circle cx="274" cy="307" r="6"/>
+    <circle cx="108" cy="346" r="7"/><circle cx="312" cy="346" r="7"/>
+    <circle cx="282" cy="463" r="6"/><circle cx="138" cy="463" r="6"/>
+    <circle cx="312" cy="502" r="7"/><circle cx="108" cy="502" r="7"/>
+    <circle cx="146" cy="619" r="6"/><circle cx="274" cy="619" r="6"/>
+    <circle cx="108" cy="658" r="7"/><circle cx="312" cy="658" r="7"/>
+    <circle cx="282" cy="775" r="6"/><circle cx="138" cy="775" r="6"/>
+  </g>
+  <g fill="url(#sphere)" stroke="#B89A5B" stroke-width="2" opacity=".96">
+    <circle cx="210" cy="34" r="4"/><circle cx="210" cy="73" r="3.5"/><circle cx="210" cy="112" r="3"/>
+    <circle cx="210" cy="151" r="3.5"/><circle cx="210" cy="190" r="4"/><circle cx="210" cy="229" r="3.5"/>
+    <circle cx="210" cy="268" r="3"/><circle cx="210" cy="307" r="3.5"/><circle cx="210" cy="346" r="4"/>
+    <circle cx="210" cy="385" r="3.5"/><circle cx="210" cy="424" r="3"/><circle cx="210" cy="463" r="3.5"/>
+    <circle cx="210" cy="502" r="4"/><circle cx="210" cy="541" r="3.5"/><circle cx="210" cy="580" r="3"/>
+    <circle cx="210" cy="619" r="3.5"/><circle cx="210" cy="658" r="4"/><circle cx="210" cy="697" r="3.5"/>
+    <circle cx="210" cy="736" r="3"/><circle cx="210" cy="775" r="3.5"/>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+.followup-form,
+.followup-history,
+.followup-patient-picker,
+.clinical-history-panel { padding: 22px; border: 1px solid var(--color-glass-borde); border-radius: 16px; background: var(--color-superficie); box-shadow: var(--sombra-glass); }
+.followup-patient-picker { margin-bottom: 22px; }
+.clinical-history-panel { margin-bottom: 22px; }
+.clinical-history-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.clinical-history-field { align-content: start; gap: 6px; }
+.clinical-history-field>small { color: var(--color-texto-suave); font-size: .76rem; font-weight: 400; line-height: 1.4; }
+.clinical-history-panel textarea { box-sizing: border-box; width: 100%; min-height: 86px; padding: 11px 13px; border: 1px solid var(--color-borde); border-radius: 10px; background: var(--color-superficie); color: var(--color-texto); font: inherit; resize: vertical; }
+.clinical-history-panel textarea:focus,.clinical-history-panel input:focus { outline: 2px solid var(--color-primario); outline-offset: 1px; }
+.clinical-custom-fields { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--color-borde); }
+.clinical-custom-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.clinical-custom-heading h3 { margin: 0; color: var(--color-secundario); font-size: 1rem; }
+.clinical-custom-heading small { color: var(--color-texto-suave); }
+.clinical-custom-field { display: grid; grid-template-columns: minmax(160px, .65fr) minmax(0, 1.5fr) auto; align-items: end; gap: 12px; margin-bottom: 12px; }
+.clinical-add-field { display: flex; gap: 9px; max-width: 620px; margin-top: 14px; }
+.clinical-add-field input,.clinical-custom-field input { box-sizing: border-box; width: 100%; min-height: 40px; padding: 8px 11px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-texto); font: inherit; }
+.clinical-add-field button,.clinical-remove-field { min-height: 40px; padding: 0 12px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-acento-texto); font: inherit; font-size: .82rem; font-weight: 650; cursor: pointer; }
+.clinical-add-field button:disabled { opacity: .5; cursor: not-allowed; }
+.clinical-history-readonly { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.clinical-history-readonly article { padding: 14px; border: 1px solid var(--color-borde); border-radius: 11px; background: var(--color-superficie-suave); }
+.clinical-history-readonly h3 { margin: 0 0 7px; color: var(--color-secundario); font-size: .9rem; }
+.clinical-history-readonly p { margin: 0; color: var(--color-texto); font-size: .87rem; line-height: 1.55; white-space: pre-wrap; }
+.clinical-history-meta { margin: 14px 0 0; color: var(--color-texto-suave); font-size: .77rem; }
+.patient-summary-card { margin: 0 0 22px; padding: 22px; border: 1px solid var(--color-glass-borde); border-radius: 16px; background: var(--color-superficie); box-shadow: var(--sombra-glass); }
+.patient-summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.patient-summary-grid article { padding: 15px; border: 1px solid var(--color-borde); border-radius: 11px; background: var(--color-superficie-suave); }
+.patient-summary-grid h3 { margin: 0 0 10px; color: var(--color-secundario); font-size: .95rem; }
+.patient-summary-grid p { margin: 6px 0; color: var(--color-texto-suave); font-size: .82rem; line-height: 1.45; }
+.patient-summary-grid strong { color: var(--color-texto); }
+.bmi-panel { margin: 0 0 22px; padding: 22px; border: 1px solid var(--color-glass-borde); border-radius: 16px; background: var(--color-superficie); box-shadow: var(--sombra-glass); }
+.bmi-current { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.bmi-current > div { display: grid; gap: 5px; padding: 16px; border: 1px solid var(--color-borde); border-radius: 11px; background: var(--color-superficie-suave); }
+.bmi-current span,.bmi-current small { color: var(--color-texto-suave); font-size: .8rem; }
+.bmi-current strong { color: var(--color-secundario); font-size: 1.35rem; }
+.bmi-disclaimer { margin: 12px 0 0; color: var(--color-texto-suave); font-size: .78rem; line-height: 1.5; }
+.meal-plan-panel { margin: 0 0 22px; padding: 22px; border: 1px solid var(--color-glass-borde); border-radius: 16px; background: var(--color-superficie); box-shadow: var(--sombra-glass); }
+.meal-plan-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.meal-plan-panel textarea { box-sizing: border-box; width: 100%; min-height: 70px; padding: 10px 12px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-texto); font: inherit; resize: vertical; }
+.meal-plan-meals { display: grid; gap: 12px; margin-top: 15px; }
+.meal-plan-editor { padding: 15px; border: 1px solid var(--color-borde); border-radius: 12px; background: var(--color-superficie-suave); }
+.meal-plan-editor-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.meal-plan-editor-heading h3,.meal-adherence-form h3,.meal-adherence-history h3 { margin: 0; color: var(--color-secundario); font-size: .98rem; }
+.meal-plan-editor-heading button,.meal-plan-add { min-height: 34px; padding: 0 11px; border: 1px solid var(--color-borde); border-radius: 8px; background: var(--color-superficie); color: var(--color-acento-texto); font: inherit; font-size: .8rem; cursor: pointer; }
+.meal-plan-add { margin-top: 14px; }
+.meal-plan-readonly { padding: 16px; border: 1px solid var(--color-borde); border-radius: 12px; background: var(--color-superficie-suave); }
+.meal-plan-readonly h3 { margin: 0 0 6px; color: var(--color-secundario); }
+.meal-plan-readonly>p,.meal-plan-readonly div p { color: var(--color-texto-suave); font-size: .86rem; line-height: 1.5; white-space: pre-wrap; }
+.meal-plan-readonly div { padding-top: 10px; border-top: 1px solid var(--color-borde); }
+.meal-plan-readonly h4 { margin: 0; color: var(--color-texto); }
+.meal-plan-readonly small { color: var(--color-texto-suave); }
+.meal-adherence-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 12px; margin-top: 16px; padding: 16px; border: 1px solid var(--color-borde); border-radius: 12px; }
+.meal-adherence-form h3 { grid-column: 1 / -1; }
+.meal-adherence-form select { min-height: 40px; padding: 0 10px; border: 1px solid var(--color-borde); border-radius: 9px; background: var(--color-superficie); color: var(--color-texto); font: inherit; }
+.meal-adherence-form .primary-button { min-height: 40px; padding: 0 12px; border: 0; border-radius: 8px; background: var(--color-primario); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.meal-adherence-history { margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--color-borde); }
+.meal-adherence-history ul { display: grid; gap: 8px; padding: 0; margin: 12px 0 0; list-style: none; }
+.meal-adherence-history li { display: grid; grid-template-columns: 150px 140px minmax(0, 1fr); gap: 10px; padding: 10px 12px; border: 1px solid var(--color-borde); border-radius: 9px; color: var(--color-texto-suave); font-size: .82rem; }
+.meal-adherence-history li strong { color: var(--color-texto); }
+.followup-patient-picker .appointment-section-heading { margin-bottom: 14px; }
+.followup-patient-search { margin-bottom: 14px; }
+.followup-patient-list { display: grid; gap: 9px; }
+.followup-patient-option { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; min-height: 68px; padding: 11px 13px; border: 1px solid var(--color-borde); border-radius: 12px; background: var(--color-superficie-suave); color: var(--color-texto); text-align: left; cursor: pointer; transition: border-color .16s ease, background .16s ease, transform .16s ease; }
+.followup-patient-option:hover { border-color: var(--color-primario); transform: translateY(-1px); }
+.followup-patient-option:focus-visible { outline: 3px solid var(--color-primario); outline-offset: 2px; }
+.followup-patient-selected { border-color: var(--color-primario); background: var(--color-acento-suave); box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-primario) 18%, transparent); }
+.followup-patient-avatar { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 13px; background: var(--color-superficie); color: var(--color-acento-texto); font-weight: 800; }
+.followup-patient-info,.followup-patient-meta { display: grid; min-width: 0; gap: 3px; }
+.followup-patient-info strong { overflow: hidden; color: var(--color-secundario); text-overflow: ellipsis; white-space: nowrap; }
+.followup-patient-info small,.followup-patient-meta small { overflow: hidden; color: var(--color-texto-suave); font-size: .76rem; text-overflow: ellipsis; white-space: nowrap; }
+.followup-patient-meta { justify-items: end; text-align: right; }
+.followup-patient-meta strong { color: var(--color-acento-texto); font-size: .9rem; }
+.followup-picker-empty { padding: 18px; border: 1px dashed var(--color-acento-borde); border-radius: 11px; color: var(--color-texto-suave); text-align: center; }
+.followup-form { margin-bottom: 24px; }
+.followup-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.followup-form textarea,
+.record-modal-field textarea { box-sizing: border-box; width: 100%; min-height: 94px; padding: 11px 13px; border: 1px solid var(--color-borde); border-radius: 10px; background: var(--color-superficie); color: var(--color-texto); font: inherit; resize: vertical; }
+.followup-form textarea:focus,
+.record-modal-field textarea:focus { outline: 2px solid var(--color-primario); outline-offset: 1px; }
+.followup-observations { grid-column: 1 / -1; }
+.followup-hint { margin: 12px 0 0; color: var(--color-texto-suave); font-size: .84rem; }
+.followup-history > .appointment-section-heading { margin-bottom: 18px; }
+.followup-records { display: grid; gap: 14px; }
+.followup-record { padding: 19px; }
+.followup-record-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.followup-record-heading .page-eyebrow { margin-bottom: 4px; text-transform: capitalize; }
+.followup-record-heading h3 { margin: 0; color: var(--color-secundario); font-size: 1.08rem; }
+.followup-record-heading small { display: inline-block; margin-top: 4px; color: var(--color-texto-suave); }
+.followup-record-actions { display: flex; gap: 7px; }
+.followup-record-actions button { min-height: 34px; padding: 0 11px; border: 1px solid var(--color-borde); border-radius: 8px; background: var(--color-superficie); color: var(--color-acento-texto); font: inherit; font-size: .8rem; font-weight: 650; cursor: pointer; }
+.followup-record-actions .followup-delete { color: #a1362d; }
+.followup-measures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 17px 0 0; }
+.followup-measures div { padding: 12px; border-radius: 10px; background: var(--color-superficie-suave); }
+.followup-measures dt { color: var(--color-texto-suave); font-size: .76rem; }
+.followup-measures dd { margin: 5px 0 0; color: var(--color-texto); font-weight: 700; }
+.followup-notes { margin: 14px 0 0; color: var(--color-texto-suave); font-size: .88rem; line-height: 1.55; white-space: pre-wrap; }
+.followup-notes strong { color: var(--color-texto); }
+.followup-authorship { margin: 12px 0 0; color: var(--color-texto-suave); font-size: .75rem; }
+@media (max-width: 850px) { .patient-summary-grid { grid-template-columns: 1fr; } .bmi-current { grid-template-columns: 1fr; } .meal-adherence-form { grid-template-columns: 1fr; } .meal-adherence-form h3 { grid-column: auto; } }
+@media (max-width: 650px) { .followup-form,.followup-history,.followup-patient-picker,.clinical-history-panel,.patient-summary-card,.bmi-panel,.meal-plan-panel { padding: 16px; } .followup-form-grid,.clinical-history-fields,.clinical-history-readonly,.meal-plan-fields { grid-template-columns: 1fr; } .followup-observations { grid-column: auto; } .followup-record-heading { flex-direction: column; } .followup-measures { grid-template-columns: 1fr; } .followup-patient-option { grid-template-columns: 38px minmax(0,1fr); } .followup-patient-avatar { width: 36px; height: 36px; } .followup-patient-meta { grid-column: 2; justify-items: start; text-align: left; } .clinical-custom-field { grid-template-columns: 1fr; } .clinical-add-field { flex-direction: column; } .meal-adherence-history li { grid-template-columns: 1fr; gap: 4px; } }
