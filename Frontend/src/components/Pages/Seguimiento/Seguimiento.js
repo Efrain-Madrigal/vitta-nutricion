@@ -155,7 +155,8 @@ function Seguimiento() {
   }, [patients, patientSearch]);
 
   function selectPatient(patientId) {
-    setSelectedPatientId(patientId);
+    const nextPatientId = selectedPatientId === patientId ? '' : patientId;
+    setSelectedPatientId(nextPatientId);
     setForm(blankForm());
     setClinicalHistory(null);
     setClinicalAccessLogs([]);
@@ -277,7 +278,7 @@ function Seguimiento() {
             <div className="clinical-history-readonly">{clinicalFields.map(([key, label]) => clinicalHistory[key] ? <article key={key}><h3>{label}</h3><p>{clinicalHistory[key]}</p></article> : null)}{clinicalHistory.camposPersonalizados?.map((field, index) => <article key={`${field.label}-${index}`}><h3>{field.label}</h3><p>{field.value || 'Sin información registrada.'}</p></article>)}{!clinicalFields.some(([key]) => clinicalHistory[key]) && !clinicalHistory.camposPersonalizados?.length && <p>No hay información clínica registrada todavía.</p>}</div>
             {clinicalHistory.updatedAt && <p className="clinical-history-meta">Última actualización: {new Date(clinicalHistory.updatedAt).toLocaleString('es-MX')}</p>}
             {clinicalHistory.auditTrail?.length > 0 && <div className="clinical-audit"><h3>Actividad del expediente</h3><ul>{[...clinicalHistory.auditTrail].reverse().slice(0, 20).map((item, index) => <li key={`${item.changedAt}-${index}`}><span>{item.action === 'creacion' ? 'Creado' : 'Modificado'} por {item.changedBy}</span><time>{new Date(item.changedAt).toLocaleString('es-MX')}</time></li>)}</ul></div>}
-            {clinicalAccessLogs.length > 0 && <div className="clinical-audit"><h3>Accesos recientes al expediente</h3><ul>{clinicalAccessLogs.slice(0, 20).map((item, index) => <li key={`${item.id || item.accessedAt}-${index}`}><span>{item.accessedBy} · {item.accessorRole === 'superusuario' ? 'Superusuario' : item.accessorRole === 'administrador' ? 'Nutriólogo' : 'Paciente'} · {item.action === 'consulta' ? 'Consulta' : item.action}</span><time>{new Date(item.accessedAt).toLocaleString('es-MX')}</time></li>)}</ul></div>}
+            {canEdit && clinicalAccessLogs.length > 0 && <div className="clinical-audit"><h3>Accesos recientes al expediente</h3><ul>{clinicalAccessLogs.slice(0, 20).map((item, index) => <li key={`${item.id || item.accessedAt}-${index}`}><span>{item.accessedBy} · {item.accessorRole === 'superusuario' ? 'Superusuario' : item.accessorRole === 'administrador' ? 'Nutriólogo' : 'Paciente'} · {item.action === 'consulta' ? 'Consulta' : item.action}</span><time>{new Date(item.accessedAt).toLocaleString('es-MX')}</time></li>)}</ul></div>}
           </> : <div className="followup-picker-empty">Tu nutriólogo aún no ha completado tu historial clínico.</div>}
     </section>
 

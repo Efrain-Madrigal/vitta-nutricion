@@ -12,7 +12,7 @@
   --color-superficie: rgba(255, 255, 255, 0.76);
   --color-texto: #28372D;
   --color-texto-suave: #66776A;
-  --color-borde: rgba(255, 255, 255, 0.78);
+  --color-borde: rgba(41, 77, 56, 0.28);
   --color-sidebar: rgba(224, 237, 222, 0.76);
   --color-superficie-suave: rgba(246, 248, 241, 0.78);
   --color-acento-suave: rgba(196, 220, 191, 0.52);
@@ -25,7 +25,7 @@
   --font-interface: "Roboto Flex", "Roboto", sans-serif;
   --font-editorial: "EB Garamond", Georgia, serif;
   --font-detail: "Roboto Italic", "Roboto", sans-serif;
-  --color-glass-borde: rgba(255, 255, 255, 0.72);
+  --color-glass-borde: rgba(79, 128, 96, 0.34);
   --sombra-glass: 0 18px 48px rgba(40, 76, 51, 0.13);
   --desenfoque-glass: 18px;
 }

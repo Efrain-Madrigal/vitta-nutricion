@@ -44,7 +44,6 @@ function Configuracion() {
         <div className="settings-fields">
           <label className="form-field"><span>Nombre del negocio</span><input value={settings.nombreNegocio} disabled={!canEdit} onChange={(event) => { setSettings({ ...settings, nombreNegocio: event.target.value }); setGuardado(false); }} /></label>
           <label className="form-field"><span>Correo de contacto</span><input type="email" value={settings.correo} disabled={!canEdit} onChange={(event) => { setSettings({ ...settings, correo: event.target.value }); setGuardado(false); }} /></label>
-          <label className="form-field"><span>Moneda</span><select value={settings.moneda} disabled={!canEdit} onChange={(event) => { setSettings({ ...settings, moneda: event.target.value }); setGuardado(false); }}><option value="MXN">Peso mexicano (MXN)</option><option value="USD">Dólar estadounidense (USD)</option></select></label>
         </div>
         {canEdit && <div className="settings-actions">{guardado && <span className="save-message" role="status">Configuración guardada.</span>}<button className="primary-button" type="submit" disabled={saving}>{saving ? 'Guardando…' : 'Guardar cambios'}</button></div>}
       </form>}

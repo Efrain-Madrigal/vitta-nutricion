@@ -418,7 +418,7 @@ app.get('/api/clinical-history/:patientId', authenticate, async (req, res, next)
     if (!patient) return res.status(404).json({ error: 'No se encontró un paciente disponible para esta cuenta.' });
     const history = await req.db.collection('clinicalHistories').findOne({ patientId: patient._id.toString() });
     if (history) await req.db.collection('clinicalAccessLogs').insertOne({ patientId: patient._id.toString(), patientName: patient.name, accessedBy: req.auth.email, accessorId: req.auth.sub, accessorRole: req.auth.role, action: 'consulta', accessedAt: new Date() });
-    const accessLogs = history ? await req.db.collection('clinicalAccessLogs').find({ patientId: patient._id.toString() }).sort({ accessedAt: -1 }).limit(50).toArray() : [];
+    const accessLogs = history && req.auth.role !== 'usuario' ? await req.db.collection('clinicalAccessLogs').find({ patientId: patient._id.toString() }).sort({ accessedAt: -1 }).limit(50).toArray() : [];
     res.json({ history: history ? publicRecord(history) : null, patient: publicUser(patient), accessLogs: accessLogs.map(publicRecord) });
   } catch (error) { next(error); }
 });

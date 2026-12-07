@@ -73,7 +73,7 @@ function PlanAlimenticio() {
   }, [selectedPatientId]);
 
   function selectPatient(patientId) {
-    setSelectedPatientId(patientId); setPlan(null); setPlanForm(blankPlan()); setAdherence([]); setMessage(''); setError('');
+    setSelectedPatientId((current) => current === patientId ? '' : patientId); setPlan(null); setPlanForm(blankPlan()); setAdherence([]); setMessage(''); setError('');
   }
 
   function updateMeal(index, key, value) {
